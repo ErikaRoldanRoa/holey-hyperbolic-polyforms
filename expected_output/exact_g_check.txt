@@ -1,0 +1,66 @@
+g_3_7_h1.txt: a {3,7}-polyform with 11 tiles inside A(4), containing tile 0, edge-connected, with 1 hole (sizes 1): verified
+g_3_7_h2.txt: a {3,7}-polyform with 18 tiles inside A(4), containing tile 0, edge-connected, with 2 holes (sizes 1 1): verified
+g_3_7_h3.txt: a {3,7}-polyform with 25 tiles inside A(4), containing tile 0, edge-connected, with 3 holes (sizes 1 1 1): verified
+g_3_7_h4.txt: a {3,7}-polyform with 31 tiles inside A(4), containing tile 0, edge-connected, with 4 holes (sizes 1 1 1 1): verified
+g_3_7_h5.txt: a {3,7}-polyform with 38 tiles inside A(4), containing tile 0, edge-connected, with 5 holes (sizes 1 1 1 1 1): verified
+g_3_7_h6.txt: a {3,7}-polyform with 44 tiles inside A(4), containing tile 0, edge-connected, with 6 holes (sizes 1 1 1 1 1 1): verified
+g_3_7_h7.txt: a {3,7}-polyform with 51 tiles inside A(4), containing tile 0, edge-connected, with 7 holes (sizes 1 1 1 1 1 1 1): verified
+g_3_7_h8.txt: a {3,7}-polyform with 57 tiles inside A(4), containing tile 0, edge-connected, with 8 holes (sizes 1 1 1 1 1 1 1 1): verified
+g_3_8_h1.txt: a {3,8}-polyform with 13 tiles inside A(4), containing tile 0, edge-connected, with 1 hole (sizes 1): verified
+g_3_8_h2.txt: a {3,8}-polyform with 22 tiles inside A(4), containing tile 0, edge-connected, with 2 holes (sizes 1 1): verified
+g_3_8_h3.txt: a {3,8}-polyform with 31 tiles inside A(4), containing tile 0, edge-connected, with 3 holes (sizes 1 1 1): verified
+g_3_8_h4.txt: a {3,8}-polyform with 40 tiles inside A(4), containing tile 0, edge-connected, with 4 holes (sizes 1 1 1 1): verified
+g_3_8_h5.txt: a {3,8}-polyform with 48 tiles inside A(4), containing tile 0, edge-connected, with 5 holes (sizes 1 1 1 1 1): verified
+g_3_8_h6.txt: a {3,8}-polyform with 57 tiles inside A(4), containing tile 0, edge-connected, with 6 holes (sizes 1 1 1 1 1 1): verified
+g_3_8_h7.txt: a {3,8}-polyform with 65 tiles inside A(4), containing tile 0, edge-connected, with 7 holes (sizes 1 1 1 1 1 1 1): verified
+g_3_8_h8.txt: a {3,8}-polyform with 74 tiles inside A(4), containing tile 0, edge-connected, with 8 holes (sizes 1 1 1 1 1 1 1 1): verified
+g_4_5_h1.txt: a {4,5}-polyform with 10 tiles inside A(4), containing tile 0, edge-connected, with 1 hole (sizes 1): verified
+g_4_5_h2.txt: a {4,5}-polyform with 17 tiles inside A(4), containing tile 0, edge-connected, with 2 holes (sizes 1 1): verified
+g_4_5_h3.txt: a {4,5}-polyform with 23 tiles inside A(4), containing tile 0, edge-connected, with 3 holes (sizes 1 1 1): verified
+g_4_5_h4.txt: a {4,5}-polyform with 30 tiles inside A(4), containing tile 0, edge-connected, with 4 holes (sizes 1 1 1 1): verified
+g_4_5_h5.txt: a {4,5}-polyform with 36 tiles inside A(4), containing tile 0, edge-connected, with 5 holes (sizes 1 1 1 1 1): verified
+g_4_5_h6.txt: a {4,5}-polyform with 42 tiles inside A(4), containing tile 0, edge-connected, with 6 holes (sizes 1 1 1 1 1 1): verified
+g_4_5_h7.txt: a {4,5}-polyform with 48 tiles inside A(4), containing tile 0, edge-connected, with 7 holes (sizes 1 1 1 1 1 1 1): verified
+g_4_5_h8.txt: a {4,5}-polyform with 55 tiles inside A(4), containing tile 0, edge-connected, with 8 holes (sizes 1 1 1 1 1 1 1 1): verified
+g_4_6_h1.txt: a {4,6}-polyform with 13 tiles inside A(4), containing tile 0, edge-connected, with 1 hole (sizes 1): verified
+g_4_6_h2.txt: a {4,6}-polyform with 23 tiles inside A(4), containing tile 0, edge-connected, with 2 holes (sizes 1 1): verified
+g_4_6_h3.txt: a {4,6}-polyform with 32 tiles inside A(4), containing tile 0, edge-connected, with 3 holes (sizes 1 1 1): verified
+g_4_6_h4.txt: a {4,6}-polyform with 42 tiles inside A(4), containing tile 0, edge-connected, with 4 holes (sizes 1 1 1 1): verified
+g_4_6_h5.txt: a {4,6}-polyform with 51 tiles inside A(4), containing tile 0, edge-connected, with 5 holes (sizes 1 1 1 1 1): verified
+g_4_6_h6.txt: a {4,6}-polyform with 60 tiles inside A(4), containing tile 0, edge-connected, with 6 holes (sizes 1 1 1 1 1 1): verified
+g_4_6_h7.txt: a {4,6}-polyform with 70 tiles inside A(4), containing tile 0, edge-connected, with 7 holes (sizes 1 1 1 1 1 1 1): verified
+g_4_6_h8.txt: a {4,6}-polyform with 79 tiles inside A(4), containing tile 0, edge-connected, with 8 holes (sizes 1 1 1 1 1 1 1 1): verified
+g_5_4_h1.txt: a {5,4}-polyform with 9 tiles inside A(5), containing tile 0, edge-connected, with 1 hole (sizes 1): verified
+g_5_4_h2.txt: a {5,4}-polyform with 15 tiles inside A(5), containing tile 0, edge-connected, with 2 holes (sizes 1 1): verified
+g_5_4_h3.txt: a {5,4}-polyform with 21 tiles inside A(5), containing tile 0, edge-connected, with 3 holes (sizes 1 1 1): verified
+g_5_4_h4.txt: a {5,4}-polyform with 26 tiles inside A(5), containing tile 0, edge-connected, with 4 holes (sizes 1 1 1 1): verified
+g_5_4_h5.txt: a {5,4}-polyform with 32 tiles inside A(5), containing tile 0, edge-connected, with 5 holes (sizes 1 1 1 1 1): verified
+g_5_4_h6.txt: a {5,4}-polyform with 37 tiles inside A(5), containing tile 0, edge-connected, with 6 holes (sizes 1 1 1 1 1 1): verified
+g_5_4_h7.txt: a {5,4}-polyform with 43 tiles inside A(5), containing tile 0, edge-connected, with 7 holes (sizes 1 1 1 1 1 1 1): verified
+g_5_4_h8.txt: a {5,4}-polyform with 48 tiles inside A(5), containing tile 0, edge-connected, with 8 holes (sizes 1 1 1 1 1 1 1 1): verified
+g_5_5_h1.txt: a {5,5}-polyform with 13 tiles inside A(4), containing tile 0, edge-connected, with 1 hole (sizes 1): verified
+g_5_5_h2.txt: a {5,5}-polyform with 23 tiles inside A(4), containing tile 0, edge-connected, with 2 holes (sizes 1 1): verified
+g_5_5_h3.txt: a {5,5}-polyform with 33 tiles inside A(4), containing tile 0, edge-connected, with 3 holes (sizes 1 1 1): verified
+g_5_5_h4.txt: a {5,5}-polyform with 42 tiles inside A(4), containing tile 0, edge-connected, with 4 holes (sizes 1 1 1 1): verified
+g_5_5_h5.txt: a {5,5}-polyform with 52 tiles inside A(4), containing tile 0, edge-connected, with 5 holes (sizes 1 1 1 1 1): verified
+g_5_5_h6.txt: a {5,5}-polyform with 62 tiles inside A(4), containing tile 0, edge-connected, with 6 holes (sizes 1 1 1 1 1 1): verified
+g_5_5_h7.txt: a {5,5}-polyform with 71 tiles inside A(4), containing tile 0, edge-connected, with 7 holes (sizes 1 1 1 1 1 1 1): verified
+g_5_5_h8.txt: a {5,5}-polyform with 81 tiles inside A(4), containing tile 0, edge-connected, with 8 holes (sizes 1 1 1 1 1 1 1 1): verified
+g_6_4_h1.txt: a {6,4}-polyform with 11 tiles inside A(4), containing tile 0, edge-connected, with 1 hole (sizes 1): verified
+g_6_4_h2.txt: a {6,4}-polyform with 19 tiles inside A(4), containing tile 0, edge-connected, with 2 holes (sizes 1 1): verified
+g_6_4_h3.txt: a {6,4}-polyform with 27 tiles inside A(4), containing tile 0, edge-connected, with 3 holes (sizes 1 1 1): verified
+g_6_4_h4.txt: a {6,4}-polyform with 35 tiles inside A(4), containing tile 0, edge-connected, with 4 holes (sizes 1 1 1 1): verified
+g_6_4_h5.txt: a {6,4}-polyform with 42 tiles inside A(4), containing tile 0, edge-connected, with 5 holes (sizes 1 1 1 1 1): verified
+g_6_4_h6.txt: a {6,4}-polyform with 50 tiles inside A(4), containing tile 0, edge-connected, with 6 holes (sizes 1 1 1 1 1 1): verified
+g_6_4_h7.txt: a {6,4}-polyform with 58 tiles inside A(4), containing tile 0, edge-connected, with 7 holes (sizes 1 1 1 1 1 1 1): verified
+g_6_4_h8.txt: a {6,4}-polyform with 65 tiles inside A(4), containing tile 0, edge-connected, with 8 holes (sizes 1 1 1 1 1 1 1 1): verified
+g_7_3_h1.txt: a {7,3}-polyform with 7 tiles inside A(7), containing tile 0, edge-connected, with 1 hole (sizes 1): verified
+g_7_3_h2.txt: a {7,3}-polyform with 12 tiles inside A(7), containing tile 0, edge-connected, with 2 holes (sizes 1 1): verified
+g_7_3_h3.txt: a {7,3}-polyform with 17 tiles inside A(7), containing tile 0, edge-connected, with 3 holes (sizes 1 1 1): verified
+g_7_3_h4.txt: a {7,3}-polyform with 22 tiles inside A(7), containing tile 0, edge-connected, with 4 holes (sizes 1 1 1 1): verified
+g_7_3_h5.txt: a {7,3}-polyform with 26 tiles inside A(7), containing tile 0, edge-connected, with 5 holes (sizes 1 1 1 1 1): verified
+g_7_3_h6.txt: a {7,3}-polyform with 30 tiles inside A(6), containing tile 0, edge-connected, with 6 holes (sizes 1 1 1 1 1 1): verified
+g_7_3_h7.txt: a {7,3}-polyform with 35 tiles inside A(6), containing tile 0, edge-connected, with 7 holes (sizes 1 1 1 1 1 1 1): verified
+g_7_3_h8.txt: a {7,3}-polyform with 40 tiles inside A(6), containing tile 0, edge-connected, with 8 holes (sizes 1 1 1 1 1 1 1 1): verified
+g_4_5_h4.txt: a {4,5}-polyform with 30 tiles inside A(4), containing tile 0, edge-connected, with 4 holes (sizes 1 1 1 1): verified
+g_4_6_h5.txt: a {4,6}-polyform with 51 tiles inside A(4), containing tile 0, edge-connected, with 5 holes (sizes 1 1 1 1 1): verified

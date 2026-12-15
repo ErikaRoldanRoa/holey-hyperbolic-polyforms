@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below and, if relevant, this repository together with the commit you ran."
+type: software
+title: "Holey Hyperbolic Polyforms: companion repository"
+abstract: "Code for the paper Holey Hyperbolic Polyforms: the MEGL polyforms search program that found the polyforms of Table 1 in the first version; an exact integer program for the fewest tiles of a polyform with h holes inside a region, run on every entry of Table 1, which improves eleven of them, with the optimal polyforms and a second, independent computation of the minima (CP-SAT); and Python scripts that print Table 2, check Lemma 4.4, Proposition 5.2, Lemma 5.3 and Section 5.1 (Table 3) and draw Figures 8 and 9 and the new panels of Figure 2."
+authors:
+  - family-names: Eldridge
+    given-names: Summer
+    affiliation: "Department of Mathematics, Graduate Center, City University of New York"
+    email: seldridge@gradcenter.cuny.edu
+  - family-names: Prabha
+    given-names: Adithya
+    affiliation: "University of California, Berkeley"
+    email: adithya_prabha@berkeley.edu
+  - family-names: Roger
+    given-names: Aiden
+    affiliation: "Department of Mathematics, George Mason University"
+    email: aroger29@gmu.edu
+  - family-names: Roger
+    given-names: Cooper
+    affiliation: "Department of Mathematics, George Mason University"
+    email: croger20@gmu.edu
+  - family-names: Roldán
+    given-names: Érika
+    affiliation: "Max Planck Institute for Mathematics in the Sciences, Leipzig; Department of Statistical Learning, ScaDS.AI, Leipzig University; and Université de Genève"
+    email: erika.roldan@unige.ch
+  - family-names: Toalá-Enríquez
+    given-names: Rosemberg
+    affiliation: "Departamento de Matemáticas y Física, Universidad Autónoma de Aguascalientes"
+    email: rosemberg.toala@edu.uaa.mx
+repository-code: "https://github.com/ErikaRoldanRoa/holey-hyperbolic-polyforms"
+# Licensed by part (see LICENSE): MIT for python/, build_java.sh and table1_java.sh;
+# CC BY 4.0 for the documentation, figures/, data/ and expected_output/; GPL-3.0 for megl-polyforms/.
+license:
+  - MIT
+  - CC-BY-4.0
+  - GPL-3.0-only
+keywords:
+  - polyforms
+  - hyperbolic tessellations
+  - extremal combinatorics
+  - isoperimetric inequality
+preferred-citation:
+  type: article
+  title: "Holey Hyperbolic Polyforms"
+  authors:
+    - family-names: Eldridge
+      given-names: Summer
+    - family-names: Prabha
+      given-names: Adithya
+    - family-names: Roger
+      given-names: Aiden
+    - family-names: Roger
+      given-names: Cooper
+    - family-names: Roldán
+      given-names: Érika
+    - family-names: Toalá-Enríquez
+      given-names: Rosemberg
+  journal: "The Electronic Journal of Combinatorics"
+  status: in-press
+  identifiers:
+    - type: other
+      value: "arXiv:2603.18638"
+      description: "arXiv preprint"
+  url: "https://arxiv.org/abs/2603.18638"

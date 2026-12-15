@@ -1,0 +1,14 @@
+# A {4,6}-polyform with 4 holes and 42 tiles, found by python/exact_g.py.
+# Region: A_{4,6}(4); the polyform contains the central tile 0.
+# Proved optimal in the region: no polyform with fewer tiles and 4 holes contains tile 0 and lies in A_{4,6}(4).
+# Format (version 1): one 'key value ...' entry per line, '#' starts a comment.  The tiles
+# are numbered as in tess.Tessellation(p, q, layers): layer by layer from the central tile 0,
+# a numbering that does not depend on the number of layers built.  Load and re-verify with
+#   python3 python/exact_g.py --check FILE
+format 1
+p 4
+q 6
+holes 4
+region 4
+n 42
+tiles 0 1 2 3 5 7 9 10 11 13 14 15 16 37 38 39 40 41 42 43 47 48 49 50 51 52 53 54 61 62 63 64 65 66 67 85 86 87 88 89 90 91

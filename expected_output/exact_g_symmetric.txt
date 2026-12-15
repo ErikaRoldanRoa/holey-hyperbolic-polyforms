@@ -1,0 +1,90 @@
+{3,7}, h = 5, inside A_{3,7}(4) (181 tiles; 7489 variables, 1726 constraints):
+  minimum 38 tiles, proved optimal in the region
+  re-verified from the tile list: edge-connected, 5 holes by flood fill, of sizes 1 1 1 1 1
+  interior vertices 0; outer perimeter 25, P_min(n+h) = P_min(43) = 25; the dual graph is a tree
+  lower bound for g_{3,7}(5) in the paper: 38 (Corollary 2.2), so g_{3,7}(5) = 38
+  Table 1: 38
+  tiles: 0 5 6 7 8 9 11 33 34 36 37 39 40 42 43 44 45 46 47 48 114 115 116 117 118 119 120 121 122 123 124 126 127 128 129 130 131 132
+  no polyform of the region with 38 tiles and 5 holes is invariant under a symmetry fixing tile 0
+{4,5}, h = 3, inside A_{4,5}(4) (241 tiles; 5389 variables, 2852 constraints):
+  minimum 23 tiles, proved optimal in the region
+  re-verified from the tile list: edge-connected, 3 holes by flood fill, of sizes 1 1 1
+  interior vertices 0; outer perimeter 36, P_min(n+h) = P_min(26) = 36; the dual graph is a tree
+  lower bound for g_{4,5}(3) in the paper: 23 (Corollary 2.2), so g_{4,5}(3) = 23
+  Table 1: 23
+  tiles: 0 6 7 9 11 12 41 42 43 44 45 46 47 49 50 51 52 53 193 194 195 196 197
+  no polyform of the region with 23 tiles and 3 holes is invariant under a symmetry fixing tile 0
+{4,5}, h = 4, inside A_{4,5}(4) (241 tiles; 5389 variables, 2852 constraints):
+  minimum 30 tiles, proved optimal in the region
+  re-verified from the tile list: edge-connected, 4 holes by flood fill, of sizes 1 1 1 1
+  interior vertices 0; outer perimeter 46, P_min(n+h) = P_min(34) = 46; the dual graph is a tree
+  lower bound for g_{4,5}(4) in the paper: 29 (Corollary 2.2)
+  Table 1: 30
+  tiles: 0 1 2 4 6 12 22 23 24 29 31 33 34 35 36 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138
+  a polyform with 30 tiles invariant under the reflection in the line through the centre of tile 0 and the midpoint of one of its edges: holes of sizes 1 1 1 1, outer perimeter 46, the dual graph is a tree
+  tiles: 0 6 7 9 11 12 41 42 43 44 45 46 48 50 51 52 53 54 55 190 191 192 193 194 195 196 197 198 199 200
+{4,5}, h = 5, inside A_{4,5}(4) (241 tiles; 5389 variables, 2852 constraints):
+  minimum 36 tiles, proved optimal in the region
+  re-verified from the tile list: edge-connected, 5 holes by flood fill, of sizes 1 1 1 1 1
+  interior vertices 0; outer perimeter 54, P_min(n+h) = P_min(41) = 54; the dual graph is a tree
+  lower bound for g_{4,5}(5) in the paper: 35 (Corollary 2.2)
+  Table 1: 36
+  tiles: 0 1 2 3 9 11 13 14 48 50 52 53 54 56 57 58 59 60 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 221 222 223
+  no polyform of the region with 36 tiles and 5 holes is invariant under a symmetry fixing tile 0
+{4,6}, h = 3, inside A_{4,6}(4) (673 tiles; 18853 variables, 7796 constraints):
+  minimum 32 tiles, proved optimal in the region
+  re-verified from the tile list: edge-connected, 3 holes by flood fill, of sizes 1 1 1
+  interior vertices 0; outer perimeter 54, P_min(n+h) = P_min(35) = 54; the dual graph is a tree
+  lower bound for g_{4,6}(3) in the paper: 32 (Corollary 2.2), so g_{4,6}(3) = 32
+  Table 1: 32
+  tiles: 0 8 9 11 12 71 72 73 74 75 76 77 78 79 80 82 83 84 86 87 88 491 492 493 494 512 513 514 515 516 517 518
+  no polyform of the region with 32 tiles and 3 holes is invariant under a symmetry fixing tile 0
+{4,6}, h = 5, inside A_{4,6}(4) (673 tiles; 18853 variables, 7796 constraints):
+  minimum 51 tiles, proved optimal in the region
+  re-verified from the tile list: edge-connected, 5 holes by flood fill, of sizes 1 1 1 1 1
+  interior vertices 0; outer perimeter 84, P_min(n+h) = P_min(56) = 84; the dual graph is a tree
+  lower bound for g_{4,6}(5) in the paper: 50 (Corollary 2.2)
+  Table 1: 51
+  tiles: 0 1 2 3 5 6 7 8 9 10 11 13 14 15 30 31 32 34 35 36 38 39 40 41 42 43 85 86 87 88 89 90 91 109 110 111 112 208 209 210 211 212 213 214 232 233 234 235 236 237 238
+  a polyform with 51 tiles invariant under the reflection in the line through the centre of tile 0 and one of its vertices: holes of sizes 1 1 1 1 1, outer perimeter 84, the dual graph is a tree
+  tiles: 0 4 5 6 7 9 11 13 14 15 16 61 62 63 64 65 66 67 68 69 70 72 73 74 78 79 80 82 83 84 85 86 87 88 89 90 91 430 431 432 433 434 435 436 488 489 490 491 492 493 494
+{5,4}, h = 4, inside A_{5,4}(5) (761 tiles; 15931 variables, 10854 constraints):
+  minimum 26 tiles, proved optimal in the region
+  re-verified from the tile list: edge-connected, 4 holes by flood fill, of sizes 1 1 1 1
+  interior vertices 0; outer perimeter 60, P_min(n+h) = P_min(30) = 60; the dual graph is a tree
+  lower bound for g_{5,4}(4) in the paper: 25 (Corollary 2.2)
+  Table 1: 26
+  tiles: 0 2 3 5 6 23 24 25 26 28 107 109 111 112 113 114 413 414 415 416 417 421 422 423 424 425
+  no polyform of the region with 26 tiles and 4 holes is invariant under a symmetry fixing tile 0
+{5,4}, h = 5, inside A_{5,4}(5) (761 tiles; 15931 variables, 10854 constraints):
+  minimum 32 tiles, proved optimal in the region
+  re-verified from the tile list: edge-connected, 5 holes by flood fill, of sizes 1 1 1 1 1
+  interior vertices 0; outer perimeter 73, P_min(n+h) = P_min(37) = 71; the dual graph is a tree
+  lower bound for g_{5,4}(5) in the paper: 31 (Corollary 2.2)
+  Table 1: 32
+  tiles: 0 6 7 9 10 40 42 44 45 46 48 162 163 164 165 166 167 168 169 171 172 173 174 187 188 189 190 645 646 647 648 649
+  no polyform of the region with 32 tiles and 5 holes is invariant under a symmetry fixing tile 0
+{5,5}, h = 4, inside A_{5,5}(4) (841 tiles; 19771 variables, 11574 constraints):
+  minimum 42 tiles, proved optimal in the region
+  re-verified from the tile list: edge-connected, 4 holes by flood fill, of sizes 1 1 1 1
+  interior vertices 0; outer perimeter 108, P_min(n+h) = P_min(46) = 108; the dual graph is a tree
+  lower bound for g_{5,5}(4) in the paper: 41 (Corollary 2.2)
+  Table 1: 42
+  tiles: 0 3 5 7 8 9 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51 53 54 55 56 57 58 59 348 349 350 351 352 353 369 370 371 372 373 374 375 376
+  no polyform of the region with 42 tiles and 4 holes is invariant under a symmetry fixing tile 0
+{5,5}, h = 5, inside A_{5,5}(4) (841 tiles; 19771 variables, 11574 constraints):
+  minimum 52 tiles, proved optimal in the region
+  re-verified from the tile list: edge-connected, 5 holes by flood fill, of sizes 1 1 1 1 1
+  interior vertices 0; outer perimeter 133, P_min(n+h) = P_min(57) = 133; the dual graph is a tree
+  lower bound for g_{5,5}(5) in the paper: 51 (Corollary 2.2)
+  Table 1: 52
+  tiles: 0 3 5 7 8 10 11 12 36 37 38 39 40 41 42 43 44 45 47 48 50 51 52 53 54 55 56 57 73 74 75 76 77 78 79 80 327 328 329 330 331 332 333 334 348 349 350 351 352 353 354 355
+  no polyform of the region with 52 tiles and 5 holes is invariant under a symmetry fixing tile 0
+{6,4}, h = 5, inside A_{6,4}(4) (505 tiles; 11311 variables, 8164 constraints):
+  minimum 42 tiles, proved optimal in the region
+  re-verified from the tile list: edge-connected, 5 holes by flood fill, of sizes 1 1 1 1 1
+  interior vertices 0; outer perimeter 140, P_min(n+h) = P_min(47) = 140; the dual graph is a tree
+  lower bound for g_{6,4}(5) in the paper: 41 (Corollary 2.2)
+  Table 1: 42
+  tiles: 0 1 2 3 5 7 9 11 13 31 32 33 34 35 36 37 43 44 45 46 47 48 49 55 56 58 59 60 61 67 68 69 70 71 72 73 79 80 81 82 83 84
+  no polyform of the region with 42 tiles and 5 holes is invariant under a symmetry fixing tile 0

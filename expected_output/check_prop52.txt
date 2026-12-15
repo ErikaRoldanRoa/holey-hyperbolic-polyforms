@@ -1,0 +1,7 @@
+Figure 8, {8,4}: |A|=15, holes(A)=0, chords=1, |A~|=92, h(A~)=16, hole sizes=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Proposition 5.2, {8,4}: h(A~) = |A| + h(A) + c(A) on 980 random polyforms (135 with holes, 288 with chords): all agree
+Proposition 5.2, {10,5}: h(A~) = |A| + h(A) + c(A) on 690 random polyforms (3 with holes, 15 with chords): all agree
+Proposition 5.2, {12,6}: h(A~) = |A| + h(A) + c(A) on 840 random polyforms (2 with holes, 15 with chords): all agree
+Lemma 5.3, {8,4}: extremal polyforms n=1..170: no holes, no chords, h(A~)=n with size-1 holes, |A~|=V_min(n): all
+Lemma 5.3, {10,5}: extremal polyforms n=1..30: no holes, no chords, h(A~)=n with size-1 holes, |A~|=V_min(n): all
+Lemma 5.3, {12,6}: extremal polyforms n=1..48: no holes, no chords, h(A~)=n with size-1 holes, |A~|=V_min(n): all

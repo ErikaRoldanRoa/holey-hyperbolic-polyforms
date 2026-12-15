@@ -1,0 +1,33 @@
+1. The number of holes from the local terms phi_v equals the flood fill of tess.py, on polyforms
+   obtained from A(3) by deleting random tiles while keeping edge-connectivity (seed 7).
+   {3,7}: 300 polyforms, up to 5 holes, 109 holes of two or more tiles, 318 vertices where the polyform meets itself (two or more runs): all agree
+   {3,8}: 300 polyforms, up to 5 holes, 114 holes of two or more tiles, 430 vertices where the polyform meets itself (two or more runs): all agree
+   {4,5}: 300 polyforms, up to 3 holes, 39 holes of two or more tiles, 175 vertices where the polyform meets itself (two or more runs): all agree
+   {4,6}: 300 polyforms, up to 5 holes, 44 holes of two or more tiles, 308 vertices where the polyform meets itself (two or more runs): all agree
+   {5,4}: 300 polyforms, up to 3 holes, 27 holes of two or more tiles, 107 vertices where the polyform meets itself (two or more runs): all agree
+   {5,5}: 300 polyforms, up to 4 holes, 29 holes of two or more tiles, 226 vertices where the polyform meets itself (two or more runs): all agree
+   {6,4}: 300 polyforms, up to 3 holes, 21 holes of two or more tiles, 127 vertices where the polyform meets itself (two or more runs): all agree
+   {7,3}: 300 polyforms, up to 2 holes, 12 holes of two or more tiles, 0 vertices where the polyform meets itself (two or more runs): all agree
+   {8,3}: 300 polyforms, up to 2 holes, 2 holes of two or more tiles, 0 vertices where the polyform meets itself (two or more runs): all agree
+   {4,8}: 300 polyforms, up to 5 holes, 56 holes of two or more tiles, 453 vertices where the polyform meets itself (two or more runs): all agree
+   {3,9}: 300 polyforms, up to 5 holes, 132 holes of two or more tiles, 500 vertices where the polyform meets itself (two or more runs): all agree
+2. h = 1: the fewest tiles of a polyform with one hole, containing the central tile inside A(3),
+   equals g_{p,q}(1) = pq - 2p - q + 3 (Theorem 1.2).
+   {3,7}: 11 tiles = 11
+   {3,8}: 13 tiles = 13
+   {3,9}: 15 tiles = 15
+   {3,10}: 17 tiles = 17
+   {4,5}: 10 tiles = 10
+   {4,6}: 13 tiles = 13
+   {4,7}: 16 tiles = 16
+   {5,4}: 9 tiles = 9
+   {5,5}: 13 tiles = 13
+   {5,6}: 17 tiles = 17
+   {6,4}: 11 tiles = 11
+   {6,5}: 16 tiles = 16
+   {7,3}: 7 tiles = 7
+   {7,4}: 13 tiles = 13
+   {8,3}: 8 tiles = 8
+   {8,4}: 15 tiles = 15
+   {9,3}: 9 tiles = 9
+   {10,3}: 10 tiles = 10

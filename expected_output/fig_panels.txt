@@ -1,0 +1,11 @@
+g_3_7_h5.txt: {3,7}, 38 tiles, 5 holes; centred on a vertex, 1 tile off the mirror image; 1043 tiles drawn -> 3,7,5h_crystal.png
+g_4_5_h3.txt: {4,5}, 23 tiles, 3 holes; centred on an edge, 2 tiles off the mirror image; 546 tiles drawn -> 4,5,3h_crystal.png
+g_4_5_h4.txt: {4,5}, 30 tiles, 4 holes; centred on an edge, mirror symmetric; 546 tiles drawn -> 4,5,4h_crystal.png
+g_4_5_h5.txt: {4,5}, 36 tiles, 5 holes; centred on a tile, 2 tiles off the mirror image; 545 tiles drawn -> 4,5,5h_crystal.png
+g_4_6_h3.txt: {4,6}, 32 tiles, 3 holes; centred on a tile, 3 tiles off the mirror image; 497 tiles drawn -> 4,6,3h_crystal.png
+g_4_6_h5.txt: {4,6}, 51 tiles, 5 holes; centred on a vertex, mirror symmetric; 510 tiles drawn -> 4,6,5h_crystal.png
+g_5_4_h4.txt: {5,4}, 26 tiles, 4 holes; centred on a tile, 1 tile off the mirror image; 451 tiles drawn -> 5,4,4h_crystal.png
+g_5_4_h5.txt: {5,4}, 32 tiles, 5 holes; centred on a vertex, 2 tiles off the mirror image; 440 tiles drawn -> 5,4,5h_crystal.png
+g_5_5_h4.txt: {5,5}, 42 tiles, 4 holes; centred on a tile, 2 tiles off the mirror image; 381 tiles drawn -> 5,5,4h_crystal.png
+g_5_5_h5.txt: {5,5}, 52 tiles, 5 holes; centred on an edge, 21 tiles off the mirror image; 384 tiles drawn -> 5,5,5h_crystal.png
+g_6_4_h5.txt: {6,4}, 42 tiles, 5 holes; centred on a tile, 1 tile off the mirror image; 355 tiles drawn -> 6,4,5h_crystal.png

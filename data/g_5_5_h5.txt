@@ -1,0 +1,14 @@
+# A {5,5}-polyform with 5 holes and 52 tiles, found by python/exact_g.py.
+# Region: A_{5,5}(4); the polyform contains the central tile 0.
+# Proved optimal in the region: no polyform with fewer tiles and 5 holes contains tile 0 and lies in A_{5,5}(4).
+# Format (version 1): one 'key value ...' entry per line, '#' starts a comment.  The tiles
+# are numbered as in tess.Tessellation(p, q, layers): layer by layer from the central tile 0,
+# a numbering that does not depend on the number of layers built.  Load and re-verify with
+#   python3 python/exact_g.py --check FILE
+format 1
+p 5
+q 5
+holes 5
+region 4
+n 52
+tiles 0 3 5 7 8 10 11 12 36 37 38 39 40 41 42 43 44 45 47 48 50 51 52 53 54 55 56 57 73 74 75 76 77 78 79 80 327 328 329 330 331 332 333 334 348 349 350 351 352 353 354 355

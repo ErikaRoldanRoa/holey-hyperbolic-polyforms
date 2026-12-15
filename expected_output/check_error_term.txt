@@ -1,0 +1,26 @@
+{3,7}: N=2..3480  min eps - (2+2/beta) = 0.5528   beta_pq = q-2-1/beta_qp: ok
+{3,8}: N=2..5130  min eps - (2+2/beta) = 0.4226   beta_pq = q-2-1/beta_qp: ok
+{3,10}: N=2..5904  min eps - (2+2/beta) = 0.2929   beta_pq = q-2-1/beta_qp: ok
+{3,20}: N=2..6000  min eps - (2+2/beta) = 0.1181   beta_pq = q-2-1/beta_qp: ok
+{3,50}: N=2..6000  min eps - (2+2/beta) = 0.0426   beta_pq = q-2-1/beta_qp: ok
+{4,5}: N=2..3420  min eps - (2+2/beta) = 0.8453   beta_pq = q-2-1/beta_qp: ok
+{4,6}: N=2..3936  min eps - (2+2/beta) = 0.5858   beta_pq = q-2-1/beta_qp: ok
+{4,7}: N=2..1440  min eps - (2+2/beta) = 0.4508   beta_pq = q-2-1/beta_qp: ok
+{4,10}: N=2..6000  min eps - (2+2/beta) = 0.2679   beta_pq = q-2-1/beta_qp: ok
+{4,20}: N=2..2520  min eps - (2+2/beta) = 0.1144   beta_pq = q-2-1/beta_qp: ok
+{4,50}: N=2..6000  min eps - (2+2/beta) = 0.0421   beta_pq = q-2-1/beta_qp: ok
+{5,4}: N=2..2850  min eps - (2+2/beta) = 1.2679   beta_pq = q-2-1/beta_qp: ok
+{5,5}: N=2..5775  min eps - (2+2/beta) = 0.7639   beta_pq = q-2-1/beta_qp: ok
+{5,10}: N=2..920  min eps - (2+2/beta) = 0.2614   beta_pq = q-2-1/beta_qp: ok
+{6,4}: N=2..2952  min eps - (2+2/beta) = 1.1716   beta_pq = q-2-1/beta_qp: ok
+{6,8}: N=2..828  min eps - (2+2/beta) = 0.3485   beta_pq = q-2-1/beta_qp: ok
+{7,3}: N=2..1624  min eps - (2+2/beta) = 2.7639   beta_pq = q-2-1/beta_qp: ok
+{7,4}: N=2..1008  min eps - (2+2/beta) = 1.1270   beta_pq = q-2-1/beta_qp: ok
+{8,3}: N=2..2280  min eps - (2+2/beta) = 2.5359   beta_pq = q-2-1/beta_qp: ok
+{8,4}: N=2..1760  min eps - (2+2/beta) = 1.1010   beta_pq = q-2-1/beta_qp: ok
+{10,3}: N=2..2460  min eps - (2+2/beta) = 2.3431   beta_pq = q-2-1/beta_qp: ok
+{10,5}: N=2..690  min eps - (2+2/beta) = 0.6970   beta_pq = q-2-1/beta_qp: ok
+{12,6}: N=2..1872  min eps - (2+2/beta) = 0.5132   beta_pq = q-2-1/beta_qp: ok
+{20,4}: N=2..1400  min eps - (2+2/beta) = 1.0294   beta_pq = q-2-1/beta_qp: ok
+{30,3}: N=2..6000  min eps - (2+2/beta) = 2.0770   beta_pq = q-2-1/beta_qp: ok
+smallest margin over all tilings: 0.0421 (positive means eps > 2 + 2/beta everywhere tested)

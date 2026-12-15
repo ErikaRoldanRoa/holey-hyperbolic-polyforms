@@ -1,0 +1,6 @@
+# Python dependencies of python/ (tested with Python 3.11.5, numpy 1.26.4, scipy 1.17.1, matplotlib 3.7.2).
+# tess.py, geometry.py, puncture.py, check_error_term.py, check_prop52.py, q3_bounds.py and table2.py use the standard library only.
+numpy           # exact_holes.py, exact_g.py
+scipy>=1.9      # exact_holes.py, exact_g.py: scipy.optimize.milp (HiGHS)
+matplotlib      # fig_chord.py, fig_q3_bounds.py, fig_exact.py, fig_panels.py
+ortools         # check_region_minima.py only (CP-SAT); run with ortools 9.15, numpy 2.3.5, scipy 1.17.1

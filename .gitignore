@@ -1,0 +1,7 @@
+# Java build output (see build_java.sh)
+build/
+# Python bytecode
+__pycache__/
+*.pyc
+# macOS
+.DS_Store

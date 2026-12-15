@@ -1,0 +1,12 @@
+g_3_7_h5.txt: {3,7}, 38 tiles; holes: 5 by the flood fill of tess.py, 5 from the boundary curves
+g_4_5_h3.txt: {4,5}, 23 tiles; holes: 3 by the flood fill of tess.py, 3 from the boundary curves
+g_4_5_h4.txt: {4,5}, 30 tiles; holes: 4 by the flood fill of tess.py, 4 from the boundary curves
+g_4_5_h5.txt: {4,5}, 36 tiles; holes: 5 by the flood fill of tess.py, 5 from the boundary curves
+g_4_6_h3.txt: {4,6}, 32 tiles; holes: 3 by the flood fill of tess.py, 3 from the boundary curves
+g_4_6_h5.txt: {4,6}, 51 tiles; holes: 5 by the flood fill of tess.py, 5 from the boundary curves
+g_5_4_h4.txt: {5,4}, 26 tiles; holes: 4 by the flood fill of tess.py, 4 from the boundary curves
+g_5_4_h5.txt: {5,4}, 32 tiles; holes: 5 by the flood fill of tess.py, 5 from the boundary curves
+g_5_5_h4.txt: {5,5}, 42 tiles; holes: 4 by the flood fill of tess.py, 4 from the boundary curves
+g_5_5_h5.txt: {5,5}, 52 tiles; holes: 5 by the flood fill of tess.py, 5 from the boundary curves
+g_6_4_h5.txt: {6,4}, 42 tiles; holes: 5 by the flood fill of tess.py, 5 from the boundary curves
+wrote figures/exact_polyforms.pdf
